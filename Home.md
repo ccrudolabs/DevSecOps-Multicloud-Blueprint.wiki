@@ -1,20 +1,25 @@
-# DevSecOps Multicloud Blueprint
+# Bienvenido al Blueprint DevSecOps Multicloud - Fintech 🛡️
 
-Este proyecto es un blueprint profesional para implementar una arquitectura DevSecOps segura y automatizada, en entornos híbridos multicloud (Azure y AWS), con foco en IaC, CI/CD, trazabilidad, FinOps y gobernanza.
+Este espacio documenta en profundidad todos los módulos, herramientas y lineamientos utilizados en el repositorio [DevSecOps-Multicloud-Blueprint](https://github.com/ccrudolabs/DevSecOps-Multicloud-Blueprint)
 
-## Objetivos
+## 📐 Diagrama de Arquitectura
 
-- Establecer prácticas DevSecOps repetibles y auditables
-- Unificar pipelines CI/CD con control de aprobadores
-- Integrar seguridad continua (shift left) en el ciclo de vida
-- Desplegar infraestructura con Terraform
-- Aplicar monitoreo, eventos y control de cambios
+![Arquitectura](https://raw.githubusercontent.com/ccrudolabs/DevSecOps-Multicloud-Blueprint/main/blueprint-architecture/diagram-devsecops-fintech.png)
 
-## Tecnologías Clave
+## 🔍 Secciones destacadas
 
-- Terraform para IaC
-- GitHub Actions para CI/CD
-- Azure Defender, Sentinel / AWS GuardDuty
-- Azure Policy / AWS Control Tower
-- Azure Cost Mgmt / AWS Budgets (FinOps)
-- Azure API Management / AWS API Gateway
+- [Controles Fintech](Controles_Fintech.md)
+- [CI/CD Seguro](CI_CD_Seguro.md)
+- [Protección de Repositorio](Proteccion_Repositorio.md)
+- [Simulación de Ataques](Simulacion_Ataques.md)
+- [IAM Multicloud](IAM_Multicloud.md)
+- [Checklist de Cumplimiento](Checklist_Cumplimiento.md)
+- [Arquitectura Visual](Arquitectura.md)
+
+## 🧠 Objetivo
+
+- Asegurar que cualquier despliegue en Azure, AWS o GCP siga buenas prácticas DevSecOps.
+- Aplicar cumplimiento normativo técnico (PCI DSS, ISO 27001, SOC 2).
+- Servir como base demostrativa para equipos, auditorías y entrenamientos.
+
+**© Carlos Crudo 2025 - Cloud Solutions IoT®**
