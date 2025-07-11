@@ -1,20 +1,36 @@
+
 # Bienvenido al Blueprint DevSecOps Multicloud - Fintech 🛡️
 
 Este espacio documenta en profundidad todos los módulos, herramientas y lineamientos utilizados en el repositorio [DevSecOps-Multicloud-Blueprint](https://github.com/ccrudolabs/DevSecOps-Multicloud-Blueprint)
 
-## 📐 Diagrama de Arquitectura
+---
 
-![Arquitectura](https://raw.githubusercontent.com/ccrudolabs/DevSecOps-Multicloud-Blueprint/main/blueprint-architecture/diagram-devsecops-fintech.png)
+## 📐 Diagramas de Arquitectura
+
+![Arquitectura Fintech](https://raw.githubusercontent.com/ccrudolabs/DevSecOps-Multicloud-Blueprint/main/blueprint-architecture/diagram-devsecops-fintech.png)
+
+![Layout DevSecOps Multicloud](../docs/layout-multicloud-devsecops.png)
+
+![CI/CD + Seguridad](../docs/layout-multicloud-ci-cd.png)
+
+Consulta también la descripción técnica extendida en [`docs/blueprint-extension.md`](../docs/blueprint-extension.md)
+
+---
 
 ## 🔍 Secciones destacadas
 
 - [Controles Fintech](Controles_Fintech.md)
-- [CI/CD Seguro](CI_CD_Seguro.md)
-- [Protección de Repositorio](Proteccion_Repositorio.md)
-- [Simulación de Ataques](Simulacion_Ataques.md)
+- [CI/CD Seguro](CI-CD-Seguro.md)
+- [Protección de Repositorio](Protección_Repositorios.md)
+- [Simulación de Ataques](Simulación_Ataques.md)
 - [IAM Multicloud](IAM_Multicloud.md)
-- [Checklist de Cumplimiento](Checklist_Cumplimiento.md)
-- [Arquitectura Visual](Arquitectura.md)
+- [Checklist de Cumplimiento](Checklist_Cumplimiento_Fintech.md)
+- [Arquitectura Visual](Arquitectura-Tecnica.md)
+- [Infraestructura con Terraform](Infraestructura-con-Terraform.md)
+- [Gobernanza y FinOps](Gobernanza-y-FinOps.md)
+- [Comparativa Multicloud](Comparativa-Multicloud.md)
+
+---
 
 ## 🧠 Objetivo
 
