@@ -1,29 +1,69 @@
-# 🌐 Comparativa Multicloud – DevSecOps en Azure, AWS y GCP
+# Comparativa Multicloud – DevSecOps (AWS vs Azure vs GCP)
 
-Esta página ofrece una comparación técnica de los servicios y prácticas DevSecOps más relevantes en las tres principales plataformas de nube: Microsoft Azure, Amazon Web Services (AWS) y Google Cloud Platform (GCP).
-
-| Componente                  | Azure                                 | AWS                                 | GCP                                 |
-|----------------------------|----------------------------------------|--------------------------------------|--------------------------------------|
-| **CI/CD**                  | GitHub Actions / Azure DevOps         | CodePipeline + CodeBuild            | Cloud Build                          |
-| **IaC**                    | Terraform / Bicep                     | Terraform / CloudFormation          | Terraform / Deployment Manager       |
-| **Almacenamiento tfstate** | Azure Blob Storage (con bloqueo)      | S3 + DynamoDB                       | Google Cloud Storage (GCS)           |
-| **Control de acceso**      | Entra ID, RBAC, PIM                   | IAM + SCP                           | IAM + Políticas de Organización      |
-| **Gestión de secretos**    | Azure Key Vault                       | Secrets Manager                     | Secret Manager                       |
-| **Monitoreo / Logs**       | Monitor + Log Analytics               | CloudWatch + CloudTrail             | Cloud Monitoring + Logging           |
-| **SIEM / SOC**             | Microsoft Sentinel                    | GuardDuty + Security Hub            | Security Command Center              |
-| **Validaciones de IaC**    | tfsec, tflint, Defender for DevOps    | tfsec, tflint, Inspector, CodeGuru  | tfsec, tflint, Security Scanner      |
-| **Auditoría**              | Azure Activity Logs, Sentinel         | CloudTrail                          | Cloud Audit Logs                     |
-| **Costeo / FinOps**        | Azure Cost Management + Advisor       | Cost Explorer + Budgets             | Cloud Billing Reports + Budgets      |
-| **Gateway de API**         | Azure API Management (APIM)           | Amazon API Gateway                  | Apigee / API Gateway                  |
-
-## ✅ Buenas prácticas comunes
-
-- Separar ambientes Dev, QA, PRD con tagging y control de costos
-- Aplicar políticas desde la raíz (Azure Policy, SCP, Org Policies)
-- Usar validaciones automáticas en CI antes de aplicar Terraform
-- Bloquear el archivo `tfstate` para evitar conflictos
-- Activar auditoría, escaneo de secretos y revisión de PR obligatoria
+Este documento resume las diferencias y similitudes entre los principales proveedores cloud (AWS, Azure y GCP) desde el punto de vista DevSecOps, FinOps, infraestructura como código y gobierno.
 
 ---
 
-© Carlos Crudo – DevSecOps Multicloud 2025
+## 📦 Infraestructura (Terraform)
+
+| Recurso común      | AWS                     | Azure                    | GCP                        |
+|--------------------|-------------------------|--------------------------|-----------------------------|
+| Red Virtual        | `aws_vpc`               | `azurerm_virtual_network`| `google_compute_network`   |
+| Subred             | `aws_subnet`            | `azurerm_subnet`         | `google_compute_subnetwork`|
+| Máquina virtual    | `aws_instance`          | `azurerm_linux_virtual_machine` | `google_compute_instance` |
+| Almacenamiento     | `aws_s3_bucket`         | `azurerm_storage_account`| `google_storage_bucket`    |
+
+---
+
+## 🔐 IAM & Control de Acceso
+
+| Característica     | AWS                         | Azure                    | GCP                           |
+|--------------------|-----------------------------|--------------------------|--------------------------------|
+| Servicio IAM       | IAM                         | Azure RBAC + AD          | Cloud IAM                     |
+| Política personalizada | IAM Policy JSON         | `azurerm_role_definition`| `google_project_iam_custom_role` |
+| Asignación de rol  | `aws_iam_role`              | `azurerm_role_assignment`| `google_project_iam_binding`  |
+| Principales integrados | `Service`, `User`, `Role`| `PrincipalId`            | `user:`, `serviceAccount:`    |
+
+---
+
+## 🔁 CI/CD Integración
+
+| Elemento CI/CD     | AWS                       | Azure                      | GCP                          |
+|--------------------|---------------------------|----------------------------|-------------------------------|
+| Pipeline nativo    | CodePipeline, CodeBuild   | Azure Pipelines            | Cloud Build                  |
+| Orquestador externo| GitHub Actions (soportado)| GitHub Actions (soportado) | GitHub Actions (soportado)  |
+| Validación IaC     | `tflint`, `tfsec`, `Checkov` | Igual                     | Igual                        |
+
+---
+
+## 📊 FinOps y Cost Management
+
+| Métrica/Tool       | AWS                        | Azure                      | GCP                          |
+|--------------------|----------------------------|----------------------------|------------------------------|
+| Reporte de uso     | AWS Cost Explorer          | Azure Cost Management      | Billing Export (BigQuery)    |
+| API de costos      | `Get-CECostAndUsage`       | `Get-AzConsumptionUsageDetail` | BigQuery SQL              |
+| Dashboard visual   | AWS Budgets + Grafana     | Azure Portal, Grafana      | Looker Studio (ex DataStudio)|
+
+---
+
+## 📋 Compliance y Gobernanza
+
+| Control             | AWS                         | Azure                        | GCP                          |
+|---------------------|-----------------------------|------------------------------|------------------------------|
+| Políticas           | SCP, IAM, Config Rules      | Azure Policy, Blueprints     | Org Policies                 |
+| Registros de auditoría | CloudTrail               | Azure Activity Logs          | Cloud Audit Logs             |
+| Normas integradas   | PCI, ISO, FedRAMP           | PCI, ISO, SOC 2              | PCI, ISO, SOC 2              |
+
+---
+
+## 🛡️ DevSecOps (Code Scanning)
+
+| Seguridad código    | AWS                           | Azure                        | GCP                          |
+|---------------------|-------------------------------|------------------------------|------------------------------|
+| Estático            | CodeQL, Semgrep               | Igual                        | Igual                        |
+| Contenedor          | Trivy, Dockle, AWS ECR scan   | Trivy                        | Trivy + Artifact Registry    |
+| Secrets & Keys      | Secrets Manager               | Key Vault                    | Secret Manager               |
+
+---
+
+**© Carlos Crudo 2025 – Cloud Solutions IoT®**
