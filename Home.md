@@ -1,19 +1,16 @@
-
 # Bienvenido al Blueprint DevSecOps Multicloud - Fintech 🛡️
 
-Este espacio documenta en profundidad todos los módulos, herramientas y lineamientos utilizados en el repositorio [DevSecOps-Multicloud-Blueprint](https://github.com/ccrudolabs/DevSecOps-Multicloud-Blueprint)
+Este espacio documenta todos los módulos, herramientas y lineamientos utilizados en el repositorio [DevSecOps-Multicloud-Blueprint](https://github.com/ccrudolabs/DevSecOps-Multicloud-Blueprint)
 
 ---
 
 ## 📐 Diagramas de Arquitectura
 
-![Arquitectura Fintech](https://raw.githubusercontent.com/ccrudolabs/DevSecOps-Multicloud-Blueprint/main/blueprint-architecture/diagram-devsecops-fintech.png)
+![DevSecOps Layout](../docs/layout-multicloud-devsecops.png)  
+![CI/CD Multicloud](../docs/layout-multicloud-ci-cd.png)  
+![Arquitectura Multicloud](../docs/architecture-multicloud.png)
 
-![Layout DevSecOps Multicloud](../docs/layout-multicloud-devsecops.png)
-
-![CI/CD + Seguridad](../docs/layout-multicloud-ci-cd.png)
-
-Consulta también la descripción técnica extendida en [`docs/blueprint-extension.md`](../docs/blueprint-extension.md)
+📄 Consulta la [documentación técnica completa](../docs/blueprint-extension.md)
 
 ---
 
@@ -25,17 +22,16 @@ Consulta también la descripción técnica extendida en [`docs/blueprint-extensi
 - [Simulación de Ataques](Simulación_Ataques.md)
 - [IAM Multicloud](IAM_Multicloud.md)
 - [Checklist de Cumplimiento](Checklist_Cumplimiento_Fintech.md)
-- [Arquitectura Visual](Arquitectura-Tecnica.md)
+- [Comparativa Multicloud](Comparativa-Multicloud.md)
 - [Infraestructura con Terraform](Infraestructura-con-Terraform.md)
 - [Gobernanza y FinOps](Gobernanza-y-FinOps.md)
-- [Comparativa Multicloud](Comparativa-Multicloud.md)
 
 ---
 
-## 🧠 Objetivo
+## 🎯 Objetivo del Blueprint
 
-- Asegurar que cualquier despliegue en Azure, AWS o GCP siga buenas prácticas DevSecOps.
-- Aplicar cumplimiento normativo técnico (PCI DSS, ISO 27001, SOC 2).
-- Servir como base demostrativa para equipos, auditorías y entrenamientos.
+- Unificar prácticas DevSecOps para AWS, Azure y GCP
+- Asegurar despliegues auditables y costo controlado
+- Proveer base para adopción técnica, compliance y auditoría
 
-**© Carlos Crudo 2025 - Cloud Solutions IoT®**
+**© Carlos Crudo 2025 – Cloud Solutions IoT®**
